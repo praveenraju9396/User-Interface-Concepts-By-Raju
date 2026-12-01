@@ -1,0 +1,50 @@
+<!-- let us assume this scenario
+    1.we have one main folder called praveen
+    2.in praveen i have a file name is praveen1.html
+    3.in praveen i have a another folder called raju
+    4.in raju folder i have another folder called raju1
+    5.in raju1 folder i have raju2 folder 
+    6. in raju2 folder i have raju3 folder 
+    7.finally in raju 3 folder i have a praveen2.html -->
+
+
+<html>
+    <head>
+        <title>Folder Structure</title>
+    </head>
+    <body>
+
+        <h2>Folder Structure</h2>
+
+        <pre>
+praveen/
+│
+├── praveen1.html
+│
+└── raju/
+    │
+    └── raju1/
+        │
+        └── raju2/
+            │
+            └── raju3/
+                │
+                └── praveen2.html
+        </pre>
+
+    </body>
+</html>
+
+
+
+
+
+
+
+ (Q) how the praveen1.html is navigating with praveen2.html
+
+   <a href="./raju./raju1./raju2./raju3./praveen2.html"></a> (or)
+   <a href="raju/raju1/raju2/raju3/praveen2.html"></a>
+ 
+ (Q)how the praveen 2.html is navigating with praveen1.html 
+    <a href="../../../../praveen1.html"></a>
