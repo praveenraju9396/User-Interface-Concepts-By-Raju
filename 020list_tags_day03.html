@@ -1,0 +1,154 @@
+<!-- in html we have threee types of list taags 
+ i)order list          <ol><li></li></ol>
+       in order list tag we have a sub tag called li means list item
+ ii)unorder list        <ul><li></li></ul>
+       in unorder list tag also we have a sub tag called li means list item
+ iii)definition list 
+ -->
+
+ <html>
+    <head>
+        <title>
+            WELCOME TO LEARN ABOUT  LIST TAGS(ORDER LIST,UNORDER LIST,DEFINITION LIST)
+        </title>
+    </head>
+    <body>
+        <!-- FROM HERE WE ARE GOING TO DISCUSS ABOUT ORDER LIST -->
+        <!-- ORDER LIST IS A PAIRED TAG AND IT CONTAINS A SUBTAG LIST ITEM [<ol><li></li></ol>]-->
+        <!-- ORDER LIST HAVE 3 TYPES OF SPECIFIC ATTRIBUTES THEY ARE REVERSED,TYPE,START-->
+
+        <p>***********************ORDER LIST*********************************</p>
+        
+        <ol>
+            <li> praveen</li>
+            <li>Raju</li>
+            <li>Morampudi</li>   <!-- HERE THE LIST ITEMS ARE REPRESENTED WITH NUMBERS STARTING FROM 1 -->
+        </ol>
+        <p>***********************ORDER LIST REVERSED*********************************</p>
+
+        <ol reversed>
+            <li> praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>    <!-- HERE THE LIST ITEMS ARE REPRESENTED WITH REVERSED ORDER NUMBER. HERE VALUES ARE NOT REVERSE BUT THE NUMBERS PRINTED IN REVERSED ORDER-->
+        </ol>
+        <p>***********************ORDER LIST WITH START ATTRIBUTE*********************************</p>
+
+        <ol start="123">
+            <li>praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>   <!-- HERE THE LIST ITEMS ARE REPRESENTED BUT THE NUMBERING ORDER STARTS FROM 123 -->
+        </ol>
+        <p>***********************ORDER LIST WITH START AND REVERSED*********************************</p>
+
+        <ol start="234" reversed>
+            <li>praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>    <!-- HERE THE LIST ITEMS ARE REPRESENTED WITH REVERSE ORDER NUMBER.THE REVERSE NUMBER STARTS FROM 234-->
+        </ol>
+        <p>***********************ORDER LIST WITH TYPE*********************************</p>
+
+        <ol type="a">
+            <li>praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>    <!-- a,b,c,----ab,ac,ad,------ba,bb,bc,------ca,cb,cc,cd----- continues -->
+        </ol>
+        <p>********************************************************</p>
+
+        <ol type="A">
+            <li>praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>   <!-- A,B,C,----AB,AC,AD,------BA,BB,BC,------CA,CB,CC,CD----- continues -->
+        </ol>
+        <p>********************************************************</p>
+        <ol type="i">
+            <li>praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>  <!--HERE THE LIST ITEMS ARE REPRESENTED WITH HELP OF SMALL ROMAN NUMBERS LIKE i.ii,iii,--- continue-->  
+        </ol>
+        <p>********************************************************</p>
+        <ol type="I">
+            <li>praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>   <!-- I,II,III,IV,---- continue -->
+        </ol>
+        <p>********************************************************</p>
+        <ol type="a" reversedx>
+            <li>praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>   <!-- REVERSED ORDER-->
+        </ol>
+        <p>********************************************************</p>
+        <ol type="A" reversed>
+            <li>praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>      <!-- REVERSED ORDER-->
+        </ol>
+        <p>********************************************************</p>
+        <ol type="i" reversed>
+            <li>praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>         <!-- REVERSED ORDER-->
+        </ol>
+        <p>********************************************************</p>
+        <ol type="I" reversed>
+            <li>praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>          <!-- REVERSED ORDER-->
+        </ol>
+        <p>*************************ORDER LIST WITHOUT TYPE VALUE IS NOT GIVEN*******************************</p>
+        <ol type="">        <!-- here we do not mention any type so by default the number starting from 1-->
+            <li>praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>          
+        </ol>
+
+        <!-- from here onwards we are going to discuss about unordered list -->
+        <!-- in unordered list the list items are represented with help of some symbols not like alphabets,roman numbers,numbers-->
+        <!-- dot(DISC) is the default html supports disc only-->
+        <!-- circle,square,none all these are related to css-->
+        <p>**************************UNORDER LIST******************************</p>
+        <ul>
+            <li>prveen</li>
+            <li>raju</li>
+            <li>morampudi</li>       <!-- HERE IT IS AN UNORDER LIST SO THE LIST ITEMS ITEMS ARE REPRESENTED WITH DOTS BECAUSE OF DOT(DISC) IS THE DEFAULT -->
+        </ul>
+        <ul style="list-style-type: disc">
+            <li>praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>  <!-- LIST ITEMS ARE REPRESENTED WITH HELP OF DOT-->
+        </ul>
+         <ul style="list-style-type: circle">
+            <li>praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>    <!-- LIST ITEMS ARE REPRESENTED WITH HELP OF CIRCLE-->
+        </ul>
+         <ul style="list-style-type: square">
+            <li>praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>     <!-- LIST ITEMS ARE REPRESENTED WITH HELP OF SQUARE-->
+        </ul>
+         <ul style="list-style-type: none">
+            <li>praveen</li>
+            <li>raju</li>
+            <li>morampudi</li>   <!-- LIST ITEMS ARE REPRESENTED WITH HELP OF NONE I.E., NO SYMBOL IS REPRESENTED-->
+        </ul>
+
+
+        <!-- FROM HERE ONWARDS WE ARE GOING TO DISCUSS ABOUT DEFINITION LIST -->
+        <!-- IN DEFINITION LIST WE HAVE 2 TAGS THEY ARE DEFINITION TERM,DEFINITION DESCRIPTION-->
+        <!-- <dl><dt><dd></dd></dt></dl> -->
+
+        <p>*********************DEFINITION LIST***********************************</p>
+        <dl>
+            <dt>HTML</dt>        <!-- dt stands for definition term-->
+            <dd>HYPER TEXT MARK UP LANGUAGE</dd>    <!-- dd stands for definition description-->
+            <dt>CSS</dt>
+            <dd>CASCADE STYLE SHEET</dd>
+        </dl>
+
+    </body>
+ </html>
+
+
+ <!-- order list is a paired tag so the order list provides numbers to the list items -->
+  <!-- we have 3 types of specific atributes related to the order list ther are [reversed,type,start] -->
